@@ -27,3 +27,15 @@ Phone, WhatsApp, email, and hours live in `assets/js/site-config.js`. Replace th
 npm run build
 npm run preview
 ```
+
+## Deploy
+
+Pushes to `main` upload the Vite `dist/` folder over FTPS via GitHub Actions.
+
+Set these repository secrets:
+
+- `FTP_SERVER`
+- `FTP_USERNAME`
+- `FTP_PASSWORD`
+- `FTP_SERVER_DIR` (optional, defaults to `/`)
+
