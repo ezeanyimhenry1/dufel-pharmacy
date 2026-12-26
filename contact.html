@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact Dufel Pharmacy | Ganaja Junction, Lokoja</title>
+    <meta
+      name="description"
+      content="Visit Dufel Pharmacy & Stores Ltd at Ajaokuta–Ganaja Road, opposite Baptist Secondary School, Ganaja Junction, Lokoja, Kogi State."
+    />
+    <link rel="icon" href="/assets/logos/logo-mark.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,560;9..144,700&family=Source+Sans+3:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/assets/css/styles.css?v=2" />
+  </head>
+  <body data-page="contact">
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="/index.html">
+          <img src="/assets/logos/logo-mark.png" alt="Dufel Pharmacy DX logo" />
+          <span class="logo-word">Dufel Pharmacy<span>Stores Ltd</span></span>
+        </a>
+        <nav class="site-nav" aria-label="Primary">
+          <a href="/index.html" data-nav="home">Home</a>
+          <a href="/about.html" data-nav="about">About</a>
+          <a href="/services.html" data-nav="services">Services</a>
+          <a href="/gallery.html" data-nav="gallery">Gallery</a>
+          <a href="/contact.html" data-nav="contact">Contact</a>
+        </nav>
+        <div class="header-actions">
+          <a class="btn btn-ghost" data-phone-link href="tel:+234XXXXXXXXXX">Call us</a>
+          <a class="btn btn-primary" data-whatsapp href="#">WhatsApp</a>
+        </div>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-label="Open menu">☰</button>
+      </div>
+    </header>
+
+    <section class="page-hero">
+      <div class="container">
+        <span class="eyebrow">Contact</span>
+        <h1>Come see us in Lokoja.</h1>
+        <p data-contact="address"></p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container contact-grid">
+        <div class="contact-list">
+          <article class="card">
+            <h3>Address</h3>
+            <p data-contact="address"></p>
+            <a data-maps-link href="#" target="_blank" rel="noopener">Open in Google Maps</a>
+          </article>
+          <article class="card">
+            <h3>Phone</h3>
+            <p><a data-contact="phoneDisplay" href="tel:+234XXXXXXXXXX"></a></p>
+            <p class="placeholder-note">Placeholder — update in assets/js/site-config.js</p>
+          </article>
+          <article class="card">
+            <h3>WhatsApp</h3>
+            <p><a data-contact="whatsappNumber" href="#"></a></p>
+            <p class="placeholder-note">Placeholder number until a real WhatsApp line is added.</p>
+          </article>
+          <article class="card">
+            <h3>Email</h3>
+            <p><a data-contact="email" href="mailto:hello@dufelpharmacy.com"></a></p>
+            <p class="placeholder-note">Placeholder inbox for dufelpharmacy.com</p>
+          </article>
+          <article class="card">
+            <h3>Opening hours</h3>
+            <p data-contact="hours"></p>
+            <p class="placeholder-note" data-contact="hoursNote"></p>
+          </article>
+        </div>
+        <div>
+          <article class="card">
+            <h3>Send a message</h3>
+            <p>This form opens WhatsApp with your note. No account is required on our side.</p>
+            <form id="contact-form">
+              <label>
+                Name
+                <input type="text" name="name" autocomplete="name" required />
+              </label>
+              <label>
+                Phone
+                <input type="tel" name="phone" autocomplete="tel" />
+              </label>
+              <label>
+                Message
+                <textarea name="message" required placeholder="How can Dufel Pharmacy help?"></textarea>
+              </label>
+              <button class="btn btn-green" type="submit">Continue on WhatsApp</button>
+            </form>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-cream">
+      <div class="container">
+        <h2>Map</h2>
+        <p>Search pin for our Lokoja address.</p>
+        <div class="map-wrap">
+          <iframe
+            data-map-embed
+            title="Map of Dufel Pharmacy, Lokoja"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            src="about:blank"
+          ></iframe>
+        </div>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div>
+          <a class="brand" href="/index.html">
+            <img src="/assets/logos/logo-mark.png" alt="" />
+            <span class="logo-word">Dufel Pharmacy<span>Stores Ltd</span></span>
+          </a>
+          <p style="margin-top: 1rem" data-contact="address"></p>
+        </div>
+        <div>
+          <h3>Visit</h3>
+          <p>Phone: <a data-contact="phoneDisplay" href="tel:+234XXXXXXXXXX"></a></p>
+          <p>Email: <a data-contact="email" href="mailto:hello@dufelpharmacy.com"></a></p>
+          <p>Hours: <span data-contact="hours"></span></p>
+        </div>
+        <div>
+          <h3>Explore</h3>
+          <p><a href="/about.html">About</a></p>
+          <p><a href="/services.html">Services</a></p>
+          <p><a href="/gallery.html">Gallery</a></p>
+          <p><a href="/contact.html">Contact</a></p>
+        </div>
+      </div>
+      <div class="container footer-bottom">
+        <span>© <span data-year></span> Dufel Pharmacy & Stores Ltd</span>
+        <span>dufelpharmacy.com</span>
+      </div>
+    </footer>
+
+    <a class="float-whatsapp" data-whatsapp href="#" aria-label="Chat on WhatsApp">WA</a>
+    <script type="module" src="/assets/js/main.js?v=2"></script>
+  </body>
+</html>
